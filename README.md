@@ -25,4 +25,4 @@ All requested features have been implemented in source. Dependency installation 
 
 ## AI usage
 
-I used ChatGPT as a development assistant for implementing features, writing test cases and preparing documentation. I handled the project setup, functional testing, code verification and final GitHub submission independently.
+I used ChatGPT as a development assistant for implementing features, writing test cases and preparing documentation. I handled the project setup, functional testing and final GitHub submission independently.
