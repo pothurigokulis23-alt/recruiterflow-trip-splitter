@@ -1,4 +1,4 @@
-# Trip Splitter
+﻿# Trip Splitter
 
 A two-page React application for recording shared Goa trip expenses and calculating member balances.
 
@@ -21,8 +21,11 @@ Quality checks: `npm run typecheck`, `npm run lint`, `npm run test`, `npm run bu
 
 ## Status and next steps
 
-All requested features have been implemented in source. Dependency installation and the automated checks could not be executed in the generation environment because npm registry access was unavailable; run the checks locally before submission. With another day, I would add more integration tests for storage recovery, filtering, deletion and keyboard navigation, and a visible warning when browser storage is unavailable.
+All requested features have been implemented and tested. TypeScript, ESLint, all 8 automated tests and the production build pass successfully.
+
+With another day, I would add more integration tests for storage recovery, filtering, deletion and keyboard navigation, along with a visible warning when browser storage is unavailable.
 
 ## AI usage
 
 I used ChatGPT as a development assistant for implementing features, writing test cases and preparing documentation. I handled the project setup, functional testing and final GitHub submission independently.
+
